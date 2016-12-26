@@ -5,7 +5,10 @@ Welcome to the scheduling-system wiki!
 ##Set Up
 If you want to run the application you have to:
 * Make sure the Java Runtime Environment (JRE) is installed and the environment variables are properly setup
-* Execute the jar file scheduling-system-1.0.0.jar (located on the root of the project)
+* Install maven
+* Execute the command mvn package
+* Execute the command java -jar ./target/scheduling-system-1.0.0.BUILD-SNAPSHOT.jar
+* Open [http://localhost:8088](http://localhost:8088)  in a web browser
 
 ##API Reference
 When using Scheduling System you will interact with the [API Reference](API)
